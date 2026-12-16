@@ -1078,6 +1078,120 @@ p {
 }
 
 /* ==========================================================================
+   Service Areas & Popular Routes
+   ========================================================================== */
+.areas-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.area-group-card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.area-group-card-highlight {
+  background: var(--navy-900);
+  color: var(--white);
+  border-color: rgba(212, 175, 55, 0.45);
+}
+
+.area-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.area-group-head h3 {
+  font-size: 1.15rem;
+  color: var(--navy-900);
+  margin: 0;
+}
+
+.area-group-card-highlight .area-group-head h3 {
+  color: var(--white);
+}
+
+.area-tag-pill {
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--navy-800);
+  background: var(--surface-tinted);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.area-tag-gold {
+  color: var(--navy-950);
+  background: var(--gold-400);
+}
+
+.area-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.area-chip {
+  font-family: var(--font-heading);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  background: var(--surface-light);
+  border: 1px solid var(--border-light);
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.area-chip:hover {
+  transform: translateY(-2px);
+  background: var(--navy-900);
+  color: var(--white);
+  border-color: var(--navy-900);
+}
+
+.area-group-card-highlight .area-chip {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.area-group-card-highlight .area-chip:hover {
+  background: var(--gold-400);
+  color: var(--navy-950);
+  border-color: var(--gold-400);
+}
+
+.area-chip-gold {
+  border-color: rgba(212, 175, 55, 0.55) !important;
+  color: var(--gold-400) !important;
+}
+
+.area-chip-gold:hover {
+  color: var(--navy-950) !important;
+}
+
+.areas-footnote {
+  margin: 18px 0 0;
+  font-size: 0.84rem;
+  color: var(--silver-300);
+}
+
+/* ==========================================================================
    Advanced WhatsApp Booking Form
    ========================================================================== */
 .booking-layout {
@@ -1710,6 +1824,7 @@ p {
   .hero-content,
   .about-grid,
   .vehicles-grid,
+  .areas-groups-grid,
   .booking-layout,
   .contact-grid {
     grid-template-columns: 1fr;

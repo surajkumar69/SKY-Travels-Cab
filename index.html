@@ -10,7 +10,7 @@
   />
   <meta
     name="keywords"
-    content="Sky Travels Cabs, Bengaluru airport taxi, Kempegowda Airport cab, Hulimavu cabs, Bannerghatta Road taxi, Toyota Innova Crysta Bengaluru, Swift Dzire cab Bengaluru, outstation cabs Bengaluru, WhatsApp cab booking"
+    content="Sky Travels Cabs, Bengaluru airport taxi, Kempegowda International Airport cab, Devanahalli cabs, Yelahanka cab, Bengaluru South taxi, Hulimavu cabs, Bannerghatta Road taxi, Arekere cab, JP Nagar cab, Koramangala cab, HSR Layout cab, Bellandur cab, Mahadevapura cab, Electronic City cab, Bommasandra cab, Whitefield cab, MG Road cab, Bengaluru to Mysore cab, Toyota Innova Crysta Bengaluru, Swift Dzire cab Bengaluru"
   />
   <meta name="author" content="Sky Travels Cabs" />
   <meta name="theme-color" content="#071224" />
@@ -720,6 +720,76 @@
       </div>
     </section>
 
+    <!-- Service Areas & Popular Routes Section -->
+    <section class="section section-tinted" id="service-areas">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">LOCATIONS &amp; ROUTES WE SERVE</span>
+          <h2 class="section-title">Serving Major Hubs Across Bengaluru &amp; Outstation Routes</h2>
+          <p class="section-subtitle">
+            Select any pickup area or destination below to pre-fill your trip enquiry in our WhatsApp booking form.
+          </p>
+        </div>
+
+        <div class="areas-groups-grid">
+          <article class="area-group-card reveal">
+            <div class="area-group-head">
+              <h3>Bengaluru South &amp; Central</h3>
+              <span class="area-tag-pill">City &amp; Local Hubs</span>
+            </div>
+            <div class="area-chips">
+              <button type="button" class="area-chip" data-area-pickup="Bengaluru South">Bengaluru South</button>
+              <button type="button" class="area-chip" data-area-pickup="Hulimavu, Bengaluru">Hulimavu</button>
+              <button type="button" class="area-chip" data-area-pickup="Bannerghatta Road, Bengaluru">Bannerghatta Road</button>
+              <button type="button" class="area-chip" data-area-pickup="Arekere, Bengaluru">Arekere</button>
+              <button type="button" class="area-chip" data-area-pickup="JP Nagar, Bengaluru">JP Nagar</button>
+              <button type="button" class="area-chip" data-area-pickup="Koramangala, Bengaluru">Koramangala</button>
+              <button type="button" class="area-chip" data-area-pickup="HSR Layout, Bengaluru">HSR Layout</button>
+              <button type="button" class="area-chip" data-area-pickup="MG Road, Bengaluru">MG Road</button>
+            </div>
+          </article>
+
+          <article class="area-group-card reveal">
+            <div class="area-group-head">
+              <h3>IT Corridors &amp; East / South-East</h3>
+              <span class="area-tag-pill">Corporate &amp; Tech Parks</span>
+            </div>
+            <div class="area-chips">
+              <button type="button" class="area-chip" data-area-pickup="Electronic City, Bengaluru">Electronic City</button>
+              <button type="button" class="area-chip" data-area-pickup="Bellandur, Bengaluru">Bellandur</button>
+              <button type="button" class="area-chip" data-area-pickup="Whitefield, Bengaluru">Whitefield</button>
+              <button type="button" class="area-chip" data-area-pickup="Mahadevapura, Bengaluru">Mahadevapura</button>
+              <button type="button" class="area-chip" data-area-pickup="Bommasandra, Bengaluru">Bommasandra</button>
+            </div>
+          </article>
+
+          <article class="area-group-card area-group-card-highlight reveal">
+            <div class="area-group-head">
+              <h3>Airport Corridor &amp; Outstation</h3>
+              <span class="area-tag-pill area-tag-gold">Airport &amp; Highway</span>
+            </div>
+            <div class="area-chips">
+              <button type="button" class="area-chip area-chip-gold" data-area-drop="Kempegowda International Airport (BLR)" data-area-service="Airport Transfer">
+                Kempegowda International Airport
+              </button>
+              <button type="button" class="area-chip" data-area-pickup="Devanahalli, Bengaluru" data-area-service="Airport Transfer">
+                Devanahalli
+              </button>
+              <button type="button" class="area-chip" data-area-pickup="Yelahanka, Bengaluru">
+                Yelahanka
+              </button>
+              <button type="button" class="area-chip area-chip-gold" data-area-drop="Mysuru (Mysore)" data-area-service="Outstation Cab">
+                Mysore (Outstation)
+              </button>
+            </div>
+            <p class="areas-footnote">
+              Pickup &amp; drop available across all other Bengaluru neighbourhoods and outstation routes on request.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Advanced WhatsApp Booking Form Section -->
     <section class="section section-light" id="booking">
       <div class="container">
@@ -809,6 +879,7 @@
                     type="text"
                     id="pickupLocation"
                     name="pickupLocation"
+                    list="serviceLocations"
                     placeholder="e.g. Hulimavu BG Road, Bengaluru"
                     required
                   />
@@ -821,11 +892,32 @@
                     type="text"
                     id="dropLocation"
                     name="dropLocation"
+                    list="serviceLocations"
                     placeholder="e.g. Kempegowda International Airport (BLR)"
                     required
                   />
                   <span class="field-error" id="dropLocationError" role="alert"></span>
                 </div>
+
+                <datalist id="serviceLocations">
+                  <option value="Kempegowda International Airport"></option>
+                  <option value="Bengaluru South"></option>
+                  <option value="Hulimavu"></option>
+                  <option value="Bannerghatta Road"></option>
+                  <option value="Arekere"></option>
+                  <option value="JP Nagar"></option>
+                  <option value="Koramangala"></option>
+                  <option value="HSR Layout"></option>
+                  <option value="Bellandur"></option>
+                  <option value="Mahadevapura"></option>
+                  <option value="Electronic City"></option>
+                  <option value="Bommasandra"></option>
+                  <option value="MG Road"></option>
+                  <option value="Whitefield"></option>
+                  <option value="Yelahanka"></option>
+                  <option value="Devanahalli"></option>
+                  <option value="Mysore"></option>
+                </datalist>
 
                 <div class="form-group">
                   <label for="travelDate">Travel Date <span class="req">*</span></label>

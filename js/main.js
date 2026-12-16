@@ -90,6 +90,41 @@
     });
   });
 
+  // Service Area chips -> smooth scroll & pre-fill pickup / drop location
+  const bookingSection = document.getElementById("booking");
+  const pickupInput = document.getElementById("pickupLocation");
+  const dropInput = document.getElementById("dropLocation");
+
+  document.querySelectorAll(".area-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const pickupVal = chip.getAttribute("data-area-pickup");
+      const dropVal = chip.getAttribute("data-area-drop");
+      const serviceVal = chip.getAttribute("data-area-service");
+
+      if (pickupVal && pickupInput) {
+        pickupInput.value = pickupVal;
+        clearFieldError(pickupInput);
+      }
+      if (dropVal && dropInput) {
+        dropInput.value = dropVal;
+        clearFieldError(dropInput);
+      }
+      if (serviceVal && serviceSelect) {
+        serviceSelect.value = serviceVal;
+        clearFieldError(serviceSelect);
+      }
+
+      if (bookingSection) {
+        bookingSection.scrollIntoView({ behavior: "smooth" });
+      }
+      if (pickupVal && dropInput && !dropVal) {
+        dropInput.focus({ preventScroll: true });
+      } else if (dropVal && pickupInput && !pickupVal) {
+        pickupInput.focus({ preventScroll: true });
+      }
+    });
+  });
+
   // ---------------------------------------------------------------------------
   // 4. WhatsApp Booking Form Validation & Submission
   // ---------------------------------------------------------------------------
